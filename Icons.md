@@ -31,3 +31,15 @@ const App: React.FC = () => {
     );
 };
 ```
+
+3. (Optional) Using storybook? Globally register icons
+
+```javascript
+// .storybook/config.js
+
+import { IconUtils } from "andculturecode-javascript-react-components";
+import { SvgIcons } from "atoms/constants/svg-icons";
+
+IconUtils.register(SvgIcons);
+
+```
